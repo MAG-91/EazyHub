@@ -1,46 +1,60 @@
-# Getting Started with Create React App
+# EazyHub
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A web dashboard from 2022, built with React and TypeScript. It is based on the
+Dashonic admin template by Themesbrand and uses Firebase for authentication.
 
-## Available Scripts
+The project is no longer actively developed.
 
-In the project directory, you can run:
+## Tech stack
 
-### `yarn start`
+- React 17 and TypeScript, set up with Create React App (`react-scripts` 4)
+- Redux Toolkit for state, React Router 5 for navigation
+- Bootstrap 5 with Reactstrap and Sass
+- Firebase 8 for authentication
+- i18next for translations
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## Getting started
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+`node-sass` 6 supports Node.js 12, 14, 15 and 16. Newer versions will most likely fail to install it.
 
-### `yarn test`
+```bash
+npm install
+npm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+The app then runs at http://localhost:3000.
 
-### `yarn build`
+## Configuration
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Firebase is configured through environment variables:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+| Variable | Purpose |
+|---|---|
+| `REACT_APP_DEFAULTAUTH` | Which authentication method to use |
+| `REACT_APP_APIKEY` | Firebase API key |
+| `REACT_APP_AUTHDOMAIN` | Firebase auth domain |
+| `REACT_APP_DATABASEURL` | Firebase database URL |
+| `REACT_APP_PROJECTID` | Firebase project ID |
+| `REACT_APP_STORAGEBUCKET` | Firebase storage bucket |
+| `REACT_APP_MESSAGINGSENDERID` | Firebase messaging sender ID |
+| `REACT_APP_APPID` | Firebase app ID |
+| `REACT_APP_MEASUREMENTID` | Google Analytics measurement ID |
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Scripts
 
-### `yarn eject`
+| Command | What it does |
+|---|---|
+| `npm start` | Starts the development server |
+| `npm test` | Runs the tests in watch mode |
+| `npm run build` | Creates a production build in `build/` |
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Project structure
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+| Folder | Content |
+|---|---|
+| `src/pages` | Pages, grouped by feature |
+| `src/components` | Layouts and shared components |
+| `src/routes` | Route definitions and the login check |
+| `src/slices` | Redux state |
+| `src/helpers` | API, Firebase and authentication helpers |
+| `src/locales` | Translations |
