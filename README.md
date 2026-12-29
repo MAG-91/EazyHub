@@ -1,5 +1,8 @@
 # EazyHub
 
+> **Training project:** I built this during my full-stack development course at Ironhack.
+> It was made for learning purposes only and is not meant for production use.
+
 A web dashboard from 2022, built with React and TypeScript. It is based on the
 Dashonic admin template by Themesbrand and uses Firebase for authentication.
 
